@@ -1,0 +1,48 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfproramana"
+		},
+		"ls_database_password": {
+			"value": ""
+		},
+		"ls_datalake_accountKey": {
+			"value": ""
+		},
+		"API_rest_properties_typeProperties_url": {
+			"value": "https://pokeapi.co/api/v2/pokemon/745"
+		},
+		"RestService1_properties_typeProperties_url": {
+			"value": "https://pokeapi.co/api/v2/pokemon?limit=100&offset=0"
+		},
+		"RestService2_properties_typeProperties_url": {
+			"value": "https://pokeapi.co/api/v2/pokemon"
+		},
+		"ls_database_properties_typeProperties_server": {
+			"value": "dfsever.database.windows.net"
+		},
+		"ls_database_properties_typeProperties_database": {
+			"value": "dfserver"
+		},
+		"ls_database_properties_typeProperties_userName": {
+			"value": "dfserver"
+		},
+		"ls_datalake_properties_typeProperties_url": {
+			"value": "https://adfstorageramana.dfs.core.windows.net/"
+		},
+		"Schedule_trigger_properties_scheduled_parameters_schema": {
+			"value": "source"
+		},
+		"Schedule_trigger_properties_scheduled_parameters_table": {
+			"value": "Orders"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
