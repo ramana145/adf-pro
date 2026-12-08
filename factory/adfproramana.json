@@ -1,0 +1,16 @@
+{
+	"name": "adfproramana",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "0f6a1e42-8657-4cd4-ab0c-e9c640585244",
+		"tenantId": "506e1d95-8ba4-48a7-8ec0-40d36e1f35f0"
+	}
+}

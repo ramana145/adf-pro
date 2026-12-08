@@ -1,0 +1,17 @@
+{
+	"name": "ls_database",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "dfsever.database.windows.net",
+			"database": "dfserver",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "dfserver",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDVENTBDQzcxLUUzODgtNDYzMS05Q0ZELTcxNDE3RTU5ODMzMl9jMzZjNDViNi02NzlmLTRjOTUtYTdkMS01YmU0MDViNWIxY2YiDQp9"
+		}
+	}
+}
